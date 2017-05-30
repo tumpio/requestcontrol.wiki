@@ -137,7 +137,7 @@
                     <table class="table">
                         <tbody>
                         <tr>
-                            <td><img src="../icons/icon-filter@19.png"/></td>
+                            <td><img src="https://raw.githubusercontent.com/tumpio/requestcontrol/master/icons/icon-filter@38.png"/></td>
                             <td>Filter Requests</td>
                             <td>Skips redirection tracking. If the matched request URL contains another
                                 URL, the request is cancelled and the tab where the request was made is navigated to the
@@ -146,21 +146,21 @@
                             </td>
                         </tr>
                         <tr>
-                            <td><img src="../icons/icon-block@19.png"/></td>
+                            <td><img src="https://raw.githubusercontent.com/tumpio/requestcontrol/master/icons/icon-block@19.png"/></td>
                             <td>Block Requests</td>
                             <td>Any request that matches a block rule will be cancelled before it is
                                 made.
                             </td>
                         </tr>
                         <tr>
-                            <td><img src="../icons/icon-redirect@19.png"/></td>
+                            <td><img src="https://raw.githubusercontent.com/tumpio/requestcontrol/master/icons/icon-redirect@19.png"/></td>
                             <td>Redirect Requests</td>
                             <td>Any request that matches a redirect rule will be redirected to the given
                                 redirect URL.
                             </td>
                         </tr>
                         <tr>
-                            <td><img src="../icons/icon-whitelist@19.png"/></td>
+                            <td><img src="https://raw.githubusercontent.com/tumpio/requestcontrol/master/icons/icon-whitelist@19.png"/></td>
                             <td>Whitelist Requests</td>
                             <td>Any request that matches a whitelist rule will be processed normally
                                 without taking any action of any other matched rules.
