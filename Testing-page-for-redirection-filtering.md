@@ -17,7 +17,7 @@
 </tr>
 <tr>
 <td>3</td>
-<td><a href="http://www.deviantart.com/users/outgoing?http://foobar2000.org">http://www.deviantart.com/users/outgoing?http://foobar2000.org</a><br /><strong>Pattern:</strong> <code>[x]</code> <code>deviantart.com</code> <code>*outgoing?*</code><br /><strong>Target URL:</strong> https://foobar2000.org</td>
+<td><a href="http://www.deviantart.com/users/outgoing?http://foobar2000.org">http://www.deviantart.com/users/outgoing?http://foobar2000.org</a><br /><strong>Pattern:</strong><code>*.deviantart.com</code> <code>*outgoing?*</code><br /><strong>Target URL:</strong> https://foobar2000.org</td>
 </tr>
 <tr>
 <td>4</td>
@@ -30,15 +30,15 @@
 <tbody>
 <tr>
 <td>5</td>
-<td><a href="https://site.com/away.php?to=https://github.com&amp;cc_key=">https://site.com/away.php?to=https://github.com&amp;cc_key=</a><br /><strong>Pattern:</strong> <code>[x]</code> <code>site.com</code> <code>*?to=*</code><br /><strong>Target URL:</strong> https://github.com</td>
+<td><a href="https://site.com/away.php?to=https://github.com&amp;cc_key=">https://site.com/away.php?to=https://github.com&amp;cc_key=</a><br /><strong>Pattern:</strong><code>*.site.com</code> <code>*?to=*</code><br /><strong>Target URL:</strong> https://github.com</td>
 </tr>
 <tr>
 <td>6</td>
-<td><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;ved=0ahUKEwiGvaeL1-HTAhUBP5oKHfDoDqQQFggrMAA&amp;url=https%3A%2F%2Faddons.mozilla.org%2F&amp;usg=AFQjCNGoTdPVJJYDmaDkKoFSpuasv6HVCg&amp;cad=rjt">https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;ved=0ahUKEwiGvaeL1-HTAhUBP5oKHfDoDqQQFggrMAA&amp;url=https%3A%2F%2Faddons.mozilla.org%2F&amp;usg=AFQjCNGoTdPVJJYDmaDkKoFSpuasv6HVCg&amp;cad=rjt</a><br /><strong>Pattern:</strong> <code>[x]</code> <code>google.*</code> <code>url?*</code><br /><strong>Target URL:</strong> https://addons.mozilla.org/</td>
+<td><a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;ved=0ahUKEwiGvaeL1-HTAhUBP5oKHfDoDqQQFggrMAA&amp;url=https%3A%2F%2Faddons.mozilla.org%2F&amp;usg=AFQjCNGoTdPVJJYDmaDkKoFSpuasv6HVCg&amp;cad=rjt">https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;ved=0ahUKEwiGvaeL1-HTAhUBP5oKHfDoDqQQFggrMAA&amp;url=https%3A%2F%2Faddons.mozilla.org%2F&amp;usg=AFQjCNGoTdPVJJYDmaDkKoFSpuasv6HVCg&amp;cad=rjt</a><br /><strong>Pattern:</strong><code>*.google.*</code> <code>url?*</code><br /><strong>Target URL:</strong> https://addons.mozilla.org/</td>
 </tr>
 <tr>
 <td>7</td>
-<td><a href="https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.fsf.org%2Fcampaigns%2F&amp;h=ATP1kf98S0FxqErjoW8VmdSllIp4veuH2_m1jl69sEEeLzUXbkNXrVnzRMp65r5vf21LJGTgJwR2b66m97zYJoXx951n-pr4ruS1osMvT2c9ITsplpPU37RlSqJsSgba&amp;s=1">https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.fsf.org%2Fcampaigns%2F&amp;h=ATP1kf98S0FxqErjoW8VmdSllIp4veuH2_m1jl69sEEeLzUXbkNXrVnzRMp65r5vf21LJGTgJwR2b66m97zYJoXx951n-pr4ruS1osMvT2c9ITsplpPU37RlSqJsSgba&amp;s=1</a><br /><strong>Pattern:</strong> <code>[x]</code> <code>facebook.com</code> <code>*u=*</code><br /><strong>Target URL:</strong> https://www.fsf.org/campaigns/</td>
+<td><a href="https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.fsf.org%2Fcampaigns%2F&amp;h=ATP1kf98S0FxqErjoW8VmdSllIp4veuH2_m1jl69sEEeLzUXbkNXrVnzRMp65r5vf21LJGTgJwR2b66m97zYJoXx951n-pr4ruS1osMvT2c9ITsplpPU37RlSqJsSgba&amp;s=1">https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.fsf.org%2Fcampaigns%2F&amp;h=ATP1kf98S0FxqErjoW8VmdSllIp4veuH2_m1jl69sEEeLzUXbkNXrVnzRMp65r5vf21LJGTgJwR2b66m97zYJoXx951n-pr4ruS1osMvT2c9ITsplpPU37RlSqJsSgba&amp;s=1</a><br /><strong>Pattern:</strong><code>l.facebook.com</code> <code>*u=*</code><br /><strong>Target URL:</strong> https://www.fsf.org/campaigns/</td>
 </tr>
 <tr>
 <td>8</td>
@@ -55,7 +55,7 @@
 <tbody>
 <tr>
 <td>10</td>
-<td><a href="https://www.amazon.com/AmazonBasics-Type-C-USB-Male-Cable/dp/B01GGKYQ02/ref=sr_1_1?s=amazonbasics&amp;srs=10112675011&amp;ie=UTF8&amp;qid=1489067885&amp;sr=8-1&amp;keywords=usb-c">https://www.amazon.com/AmazonBasics-Type-C-USB-Male-Cable/dp/B01GGKYQ02/ref=sr_1_1?s=amazonbasics&amp;srs=10112675011&amp;ie=UTF8&amp;qid=1489067885&amp;sr=8-1&amp;keywords=usb-c</a><br /><strong>Pattern:</strong> <code>[x]</code> <code>amazon.com</code> <code>*</code><br /><strong>Regex:</strong> <code class="regex">{href/(.*?)ref=.*/$1}</code><br /><strong>Target URL:</strong> https://www.amazon.com/AmazonBasics-Type-C-USB-Male-Cable/dp/B01GGKYQ02/</td>
+<td><a href="https://www.amazon.com/AmazonBasics-Type-C-USB-Male-Cable/dp/B01GGKYQ02/ref=sr_1_1?s=amazonbasics&amp;srs=10112675011&amp;ie=UTF8&amp;qid=1489067885&amp;sr=8-1&amp;keywords=usb-c">https://www.amazon.com/AmazonBasics-Type-C-USB-Male-Cable/dp/B01GGKYQ02/ref=sr_1_1?s=amazonbasics&amp;srs=10112675011&amp;ie=UTF8&amp;qid=1489067885&amp;sr=8-1&amp;keywords=usb-c</a><br /><strong>Pattern:</strong><code>*.amazon.com</code> <code>*</code><br /><strong>Regex:</strong> <code class="regex">{href/(.*?)ref=.*/$1}</code><br /><strong>Target URL:</strong> https://www.amazon.com/AmazonBasics-Type-C-USB-Male-Cable/dp/B01GGKYQ02/</td>
 </tr>
 <tr>
 <td>11</td>
@@ -76,7 +76,7 @@
 <tbody>
 <tr>
 <td>14</td>
-<td><a href="https://www.dropbox.com/s/vm2mh2lkwsug4gt/rick_morty_at.png?dl=0">https://www.dropbox.com/s/vm2mh2lkwsug4gt/rick_morty_at.png?dl=0</a><br /><strong>Pattern:</strong> <code>[x]</code> <code>dropbox.com</code> <code>*</code><br /><strong>Regex:</strong> <code class="regex">{href/^https?:\/\/www\.dropbox\.com(\/s\/.+\/.+)\?dl=\d$/https://dl.dropboxusercontent.com$1}</code><br /><strong>Target URL:</strong> https://dl.dropboxusercontent.com/s/vm2mh2lkwsug4gt/rick_morty_at.png</td>
+<td><a href="https://www.dropbox.com/s/vm2mh2lkwsug4gt/rick_morty_at.png?dl=0">https://www.dropbox.com/s/vm2mh2lkwsug4gt/rick_morty_at.png?dl=0</a><br /><strong>Pattern:</strong><code>*.dropbox.com</code> <code>*</code><br /><strong>Regex:</strong> <code class="regex">{href/^https?:\/\/www\.dropbox\.com(\/s\/.+\/.+)\?dl=\d$/https://dl.dropboxusercontent.com$1}</code><br /><strong>Target URL:</strong> https://dl.dropboxusercontent.com/s/vm2mh2lkwsug4gt/rick_morty_at.png</td>
 </tr>
 </tbody>
 </table>
