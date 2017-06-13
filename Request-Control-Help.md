@@ -16,6 +16,7 @@
                                 <li><a href="#rule-action">Rule Action</a></li>
                             </ul>
                         </li>
+                        <li><a href="#rule-priorities">Rule priorities</a></li>
                         <li><a href="#matching-all-urls">Matching all URLs</a></li>
                         <li><a href="#redirection">Redirect using pattern capturing</a></li>
                         <li style="list-style-type:none">
@@ -28,15 +29,16 @@
                     </ul>
                     <h2 id="request-control-rule" class="page-header">Request Control Rule explained</h2>
                     <p>Request Control Rule consists of <em>request pattern</em>, <em>request types</em> and <em>rule
-                        action</em>. Any request that matches a pattern of an active rule, will be intercepted taking
+                        action</em>. Requests that match a pattern of an active rule, will be intercepted taking
                         the action of the rule.</p>
                     <h2 id="request-pattern" class="page-header">Request Pattern
                         <small><sup><a href="#attr1" title="Attributed to Mozilla Contributors">[1]</a></sup></small>
                     </h2>
-                    <p>Request pattern contains three parts: <em>scheme</em>, <em>host</em> and <em>path</em>.</p>
+                    <p>Request pattern contains three parts: <em>scheme</em>, <em>host</em> and <em>path</em>.
+                        Rule can include one or more request patterns.
+                    </p>
                     <h3 id="scheme">Scheme</h3>
-                    <p>Scheme matches the protocol of the request URL. It can be set to match schemes in the following
-                        ways.</p>
+                    <p>Scheme matches the protocol of the request URL. The following schemes are supported.</p>
                     <table class="table">
                         <tbody>
                         <tr>
@@ -63,11 +65,10 @@
                             <td></td>
                         </tr>
                         <tr>
-                            <td><em>example.com</em></td>
+                            <td><em>*.example.com</em></td>
                             <td>Match the given host and any of its subdomains.</td>
-                            <td>Check the include subdomains checkbox to match any subdomain (e.g.
+                            <td>Will match any subdomain of example.com e.g.
                                 <em><strong>www</strong>.example.com</em>, <em><strong>good</strong>.example.com</em>
-                                and any other subdomain of example.com).
                             </td>
                         </tr>
                         <tr>
@@ -111,7 +112,7 @@
                     <h2 id="request-types" class="page-header">Request Types
                         <small><sup><a href="#attr2" title="Attributed to Mozilla Contributors">[2]</a></sup></small>
                     </h2>
-                    <p>Filter requests based on the type of a request. A type represents the requested resource. Rule
+                    <p>Filter requests based on the type of the request. A type represents the requested resource. Rule
                         can apply from one to many types or any type. All possible types are listed below.</p>
                     <ul>
                         <li>Document</li>
@@ -133,16 +134,18 @@
                         <li>Any Type</li>
                     </ul>
                     <h2 id="rule-action" class="page-header">Rule Action</h2>
-                    <p>There are four types of actions.</p>
+                    <p>There are four types of rule actions.</p>
                     <table class="table">
                         <tbody>
                         <tr>
-                            <td><img src="https://raw.githubusercontent.com/tumpio/requestcontrol/master/icons/icon-filter@38.png"/></td>
+                            <td><img src="https://raw.githubusercontent.com/tumpio/requestcontrol/master/icons/icon-filter@19.png"/></td>
                             <td>Filter Requests</td>
-                            <td>Skips redirection tracking. If the matched request URL contains another
-                                URL, the request is cancelled and the tab where the request was made is navigated to the
-                                contained URL. Additionally URL tracking parameters that are defined in the filtered
-                                parameters list will be removed.
+                            <td>Any request that matches a filter rule will be filtered according the filter rule
+                                configuration.
+                                With URL redirection filtering the request is taken directly to the contained redirect
+                                URL.
+                                With URL parameters trimming the configured URL parameters will be removed from
+                                requests.
                             </td>
                         </tr>
                         <tr>
@@ -155,19 +158,31 @@
                         <tr>
                             <td><img src="https://raw.githubusercontent.com/tumpio/requestcontrol/master/icons/icon-redirect@19.png"/></td>
                             <td>Redirect Requests</td>
-                            <td>Any request that matches a redirect rule will be redirected to the given
+                            <td>Any request that matches a redirect rule will be redirected to the configured
                                 redirect URL.
                             </td>
                         </tr>
                         <tr>
                             <td><img src="https://raw.githubusercontent.com/tumpio/requestcontrol/master/icons/icon-whitelist@19.png"/></td>
                             <td>Whitelist Requests</td>
-                            <td>Any request that matches a whitelist rule will be processed normally
+                            <td>Any requests that match a whitelist rule will be processed normally
                                 without taking any action of any other matched rules.
                             </td>
                         </tr>
                         </tbody>
                     </table>
+                    <h2 id="rule-priorities" class="page-header">Rule priorities</h2>
+                    <p>Rules have the following priorities:</p>
+                    <ol>
+                        <li>Whitelist rule</li>
+                        <li>Block rule</li>
+                        <li>Redirect rule</li>
+                        <li>Filter rule</li>
+                    </ol>
+                    <p>Whitelist rules have the highest priority and they revoke all other rules. Next are block rules and
+                        they revoke redirect and filter rules. Finally redirect rules will be applied before filter
+                        rules. If more than one redirect or filter rule matches a single request they will all be applied
+                        one by one.</p>
                     <h2 id="matching-all-urls" class="page-header">Matching all URLs</h2>
                     <p>The request pattern can be set to a global pattern that matches all URLs under the supported
                         schemes ("http" or "https"). The global request pattern is enabled by checking the Any URL
@@ -212,7 +227,8 @@
                     </table>
                     <h3 id="redirect-instructions">Redirect instructions</h3>
                     <pre>[parameter=value]</pre>
-                    <p>Modify the original request. Available named parameters are listed at the end of this section.</p>
+                    <p>Modify the original request. Available named parameters are listed at the end of this
+                        section.</p>
                     <h4 id="instruction-examples">Examples</h4>
                     <table class="table">
                         <tbody>
@@ -276,14 +292,6 @@
                             <td>href</td>
                             <td>https://www.example.com:8080/some/path?query=value#hash</td>
                         </tr>
-                        <tr>
-                            <td>username</td>
-                            <td></td>
-                        </tr>
-                        <tr>
-                            <td>password</td>
-                            <td></td>
-                        </tr>
                         </tbody>
                     </table>
                 </div>
@@ -315,3 +323,4 @@
         </ol>
     </div>
 </div>
+</body>
