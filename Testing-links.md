@@ -2,7 +2,7 @@
 
 Thanks @Faberman for creating this test page!
 
-<p>Testing tools: <a href="https://addons.mozilla.org/firefox/addon/httpfox/">HttpFox</a>, <a href="http://www.telerik.com/fiddler/">Fiddler</a>, <a href="https://developer.mozilla.org/docs/Tools/Network_Monitor">Firefox Network Monitor</a>, <a href="https://www.wireshark.org/">WireShark</a></p>
+<p>Testing tools: <a href="https://developer.mozilla.org/docs/Tools/Network_Monitor">Firefox Network Monitor</a>, <a href="https://www.telerik.com/fiddler/">Fiddler</a>, <a href="https://www.wireshark.org/">WireShark</a></p>
 
 <p style="font-variant: small-caps; font-weight: bold;">redirection without parameters</p>
 <table class="links">
